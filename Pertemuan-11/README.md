@@ -112,3 +112,4 @@ Pada akhir materi keseluruhan, saya melakukan commit secara total sesuai modul p
 [pertemuan-11] : menentukan kueri SELECT data kontak
 [pertemuan-11] : menjalankan kueri SELECT menggunakan MySQLi
 [pertemuan-11] : menambahkan pemeriksaan kegagalan kueri SELECT
+[pertemuan-11] : mengambil hasil SELECT menggunakan mysqli_fetch_assoc
