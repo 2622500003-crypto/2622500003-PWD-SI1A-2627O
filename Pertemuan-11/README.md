@@ -103,3 +103,4 @@ Pada akhir materi keseluruhan, saya melakukan commit secara total sesuai modul p
 [pertemuan-11] : menentukan parameter koneksi basis data P11
 [pertemuan-11] : mengatur pelaporan kesalahan MySQLi P11
 [pertemuan-11] : mengimplementasikan koneksi PHP-MySQL menggunakan MySQLi
+[pertemuan-11] : menguji koneksi dari PHP ke MySQL dengan file sementara Bernama uji_koneksi.php
