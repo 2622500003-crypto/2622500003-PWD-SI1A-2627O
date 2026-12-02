@@ -5,7 +5,7 @@ require_once("fungsi.php"); # P11
 require_once("koneksi.php"); # P11
 
 // P11: Mengambil data kontak dari basis data.
-$sql = "SELECT * FROM tbl_kontak_2622500005";
+$sql = "SELECT * FROM tbl_kontak_2622500003";
 $hasil = mysqli_query($koneksi, $sql);
 
 if (!$hasil) {
@@ -282,7 +282,7 @@ $teknologiWeb = ["HTML", "CSS", "JavaScript", "PHP", "MySQL"];
         <h2>Selamat Datang</h2>
         <p>Halo, saya <strong><?= bersihkan($namaMahasiswa); ?></strong>. Saya sedang mempelajari <strong><?= bersihkan(NAMA_MATA_KULIAH); ?></strong> pada tahun akademik <?= bersihkan($tahunAkademik); ?>.</p>
 
-        <img src="img/foto-profil.jpeg" alt="Foto profil Nama Mahasiswa" />
+        <img src="img/foto-profil.jpg" alt="Saqila Bahari Rizky" />
       </section>
 
       <section id="about">
