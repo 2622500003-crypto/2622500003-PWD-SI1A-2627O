@@ -109,3 +109,4 @@ Pada akhir materi keseluruhan, saya melakukan commit secara total sesuai modul p
 [pertemuan-10] : memeriksa dan memperbaiki data awal tabel kontak
 [pertemuan-10] : menentukan pengaturan ekspor basis data
 [pertemuan-10] : mengekspor basis data ke berkas SQL
+[pertemuan-10] : memeriksa kelengkapan berkas ekspor SQL
