@@ -98,3 +98,4 @@ Pada akhir materi keseluruhan, saya melakukan commit secara total sesuai modul p
 [pertemuan-12] : menyiapkan direktori dan lingkungan pengembangan pertemuan-12
 [pertemuan-12] : memeriksa kesiapan basis data dan tabel kontak P12
 [pertemuan-12] : menerapkan validasi sisi peladen pada formulir P12
+[pertemuan-12] : mengolah dan memvalidasi pilihan checkbox P12
