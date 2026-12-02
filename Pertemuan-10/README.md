@@ -106,3 +106,4 @@ Pada akhir materi keseluruhan, saya melakukan commit secara total sesuai modul p
 [pertemuan-10] : memasukkan data awal ke tabel kontak
 [pertemuan-10] : mempelajari perintah sql insert
 [pertemuan-10] : memeriksa data awal pada tabel kontak
+[pertemuan-10] : memeriksa dan memperbaiki data awal tabel kontak
