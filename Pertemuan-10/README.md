@@ -101,3 +101,4 @@ Pada akhir materi keseluruhan, saya melakukan commit secara total sesuai modul p
 [pertemuan-10] : menentukan nama basis data dan tabel p10
 [pertemuan-10] : merancang atribut dan tipe data tabel kontak
 [pertemuan-10] : menentukan primary key dan auto increment tabel kontak
+[pertemuan-10] : memeriksa rancangan akhir struktur tabel kontak
