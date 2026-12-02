@@ -98,3 +98,4 @@
 Pada akhir materi keseluruhan, saya melakukan commit secara total sesuai modul pada akhir.
 [pertemuan-11] : menyalin artefak pertemuan-10 ke pertemuan-11 sebagai baseline
 [pertemuan-11] : menyiapkan direktori dan lingkungan pengembangan pertemuan-11
+[pertemuan-11] : memeriksa kesiapan basis data dan tabel kontak P11
