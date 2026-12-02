@@ -101,3 +101,4 @@ Pada akhir materi keseluruhan, saya melakukan commit secara total sesuai modul p
 [pertemuan-11] : memeriksa kesiapan basis data dan tabel kontak P11
 [pertemuan-11] : membuat berkas koneksi PHP-MySQL P11
 [pertemuan-11] : menentukan parameter koneksi basis data P11
+[pertemuan-11] : mengatur pelaporan kesalahan MySQLi P11
