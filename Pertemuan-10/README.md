@@ -94,3 +94,4 @@
 [Pertemuan-10] : menyalin artefak pertemuan-07 ke pertemuan-10 sebagai baseline
 [Pertemuan-10] : menyiapkan direktori dan lingkungan Pengembangan Pertemuan-10
 [Pertemuan-10] : memeriksa kesiapan phpMyAdmin dan repositori Pertemuan-10
+[Pertemuan-10] : mengidentifikasi kebutuhan data formulir kontak p10
