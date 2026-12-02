@@ -91,9 +91,11 @@
 [Cek_Berkas_SQL] : [LANGKAH PENGUJIAN : Buka db_pwd_2622500003.sql di VS Code, cari CREATE TABLE dan INSERT INTO, lalu cocokkan dengan struktur tabel dan data di Browse.] [HASIL AKTUAL : Berkas memuat struktur tbl_kontak_2622500003 dan data awal, dan semuanya cocok.]
 
 === Riwayat Pengembangan (COMMIT) ===
+Pada akhir materi keseluruhan, saya melakukan commit secara total sesuai modul pada akhir.
 [Pertemuan-10] : menyalin artefak pertemuan-07 ke pertemuan-10 sebagai baseline
 [Pertemuan-10] : menyiapkan direktori dan lingkungan Pengembangan Pertemuan-10
 [Pertemuan-10] : memeriksa kesiapan phpMyAdmin dan repositori Pertemuan-10
 [Pertemuan-10] : mengidentifikasi kebutuhan data formulir kontak p10
 [pertemuan-10] : menentukan data formulir yang akan disimpan ke basis data
 [pertemuan-10] : menentukan representasi data pilihan minat
+[pertemuan-10] : menentukan nama basis data dan tabel p10
