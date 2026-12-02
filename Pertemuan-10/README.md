@@ -104,3 +104,4 @@ Pada akhir materi keseluruhan, saya melakukan commit secara total sesuai modul p
 [pertemuan-10] : memeriksa rancangan akhir struktur tabel kontak
 [pertemuan-10] : db_pwd_2622500003 & tbl_kontak_2622500003
 [pertemuan-10] : memasukkan data awal ke tabel kontak
+[pertemuan-10] : mempelajari perintah sql insert
