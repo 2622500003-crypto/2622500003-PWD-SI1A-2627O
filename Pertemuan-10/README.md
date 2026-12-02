@@ -96,3 +96,4 @@
 [Pertemuan-10] : memeriksa kesiapan phpMyAdmin dan repositori Pertemuan-10
 [Pertemuan-10] : mengidentifikasi kebutuhan data formulir kontak p10
 [pertemuan-10] : menentukan data formulir yang akan disimpan ke basis data
+[pertemuan-10] : menentukan representasi data pilihan minat
