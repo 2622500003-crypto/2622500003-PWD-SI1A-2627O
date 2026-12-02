@@ -107,3 +107,4 @@ Pada akhir materi keseluruhan, saya melakukan commit secara total sesuai modul p
 [pertemuan-11] : menguji penanganan kegagalan koneksi PHP-MySQL
 [pertemuan-11] : menyiapkan pemuatan berkas koneksi pada P11
 [pertemuan-11] : mengintegrasikan berkas koneksi pada index P11
+[pertemuan-11] : memeriksa alur ketersediaan koneksi pada index P11
