@@ -91,5 +91,4 @@
 [Cek_Berkas_SQL] : [LANGKAH PENGUJIAN : Buka db_pwd_2622500003.sql di VS Code, cari CREATE TABLE dan INSERT INTO, lalu cocokkan dengan struktur tabel dan data di Browse.] [HASIL AKTUAL : Berkas memuat struktur tbl_kontak_2622500003 dan data awal, dan semuanya cocok.]
 
 === Riwayat Pengembangan (COMMIT) ===
-[pertemuan-10] : menyalin artefak pertemuan-07 ke pertemuan-10 sebagai baseline
-[pertemuan-10] : menyiapkan 
+[Pertemuan-10] : menyalin artefak pertemuan-07 ke pertemuan-10 sebagai baseline
