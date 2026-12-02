@@ -106,3 +106,4 @@ Pada akhir materi keseluruhan, saya melakukan commit secara total sesuai modul p
 [pertemuan-11] : menguji koneksi dari PHP ke MySQL dengan file sementara Bernama uji_koneksi.php
 [pertemuan-11] : menguji penanganan kegagalan koneksi PHP-MySQL
 [pertemuan-11] : menyiapkan pemuatan berkas koneksi pada P11
+[pertemuan-11] : mengintegrasikan berkas koneksi pada index P11
