@@ -107,3 +107,25 @@ Aplikasi berhasil mengambil record berdasarkan ID menggunakan prepared statement
 **Status pengujian:** Berhasil
 
 **Catatan kendala:** Tidak ada
+
+## G.1 Penentuan Sumber Nilai Formulir
+
+| Variabel | Fungsi |
+|---|---|
+| `$modeEdit` | Menentukan apakah URL memuat parameter `id` |
+| `$recordDitemukan` | Menentukan apakah record berhasil diperoleh melalui SELECT |
+| `$nilaiForm` | Menentukan sumber nilai awal formulir |
+| `$oldInput` | Mempertahankan masukan sebelumnya pada formulir tambah |
+
+**Hasil pemeriksaan**
+
+- Kode pengambilan `$oldInput` dari session: Tetap tersedia
+- Deklarasi `$modeEdit`: Sesuai
+- Deklarasi `$recordDitemukan`: Sesuai
+- Penentuan `$nilaiForm`: Sesuai
+
+**Catatan hasil:** Sumber nilai formulir sudah dibedakan. Data record hasil SELECT digunakan jika record ditemukan, sedangkan old input digunakan untuk mempertahankan masukan pada formulir tambah.
+
+**Status:** Sesuai
+
+**Catatan kendala:** Tidak ada
