@@ -16,3 +16,20 @@
 **Status:** Berhasil
 
 **Kendala:** Tidak ada
+
+## B.3 Pemeriksaan Basis Data dan Tabel Kontak
+
+| No | Yang diperiksa | Hasil |
+|---|---|---|
+| 1 | phpMyAdmin terhubung ke MySQL | Berhasil |
+| 2 | Basis data db_pwd_2622500003 tersedia | Sesuai |
+| 3 | Tabel tbl_kontak_2622500003 tersedia | Sesuai |
+| 4 | Atribut id bertipe INT, primary key, AUTO_INCREMENT | Sesuai |
+| 5 | Atribut lain sesuai praktikum P12 | Sesuai |
+| 6 | Tersedia minimal satu record untuk data uji | Sesuai |
+
+**Catatan hasil:** Basis data dan tabel kontak dapat diakses melalui phpMyAdmin. Atribut id digunakan sebagai primary key untuk mengidentifikasi setiap record, dan data kontak tersedia untuk pengujian P13.
+
+**Status:** Berhasil
+
+**Kendala:** Tidak ada
