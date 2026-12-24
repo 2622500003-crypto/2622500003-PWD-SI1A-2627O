@@ -80,3 +80,28 @@ Berkas P13 berhasil disalin ke Pertemuan-14. Apache dan MySQL berjalan, dan apli
 
 **Catatan kendala:**
 Tidak ada
+
+## B.3 Pemeriksaan Basis Data dan Tabel Kontak
+
+- Nama basis data: `db_pwd_2622500003`
+- Nama tabel: `tbl_kontak_2622500003`
+- Atribut primary key: `id`
+- Tipe data `id`: `INT`
+- `AUTO_INCREMENT`: Ya
+- Jumlah record saat pemeriksaan: [isi jumlah]
+- Record yang tersedia untuk pengujian: [isi ID, contoh: 9, 10]
+
+**Hasil pemeriksaan:**
+- Basis data tersedia: Ya
+- Tabel kontak tersedia: Ya
+- Struktur atribut sesuai: Ya
+- Primary key dan `AUTO_INCREMENT` sesuai: Ya
+- Record kontak tersedia: Ya
+
+**Catatan hasil pemeriksaan:**
+Basis data dan tabel kontak tersedia dengan struktur yang sesuai dengan praktikum P13. Atribut id berfungsi sebagai primary key dan data kontak dapat digunakan untuk pengujian.
+
+**Status pemeriksaan:** Berhasil
+
+**Catatan kendala:**
+Tidak ada
