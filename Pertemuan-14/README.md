@@ -105,3 +105,23 @@ Basis data dan tabel kontak tersedia dengan struktur yang sesuai dengan praktiku
 
 **Catatan kendala:**
 Tidak ada
+
+## C. Pemahaman Alur Validasi dan Penyimpanan Perubahan Data
+
+Materi yang telah dipelajari:
+1. Alur UPDATE tahap kedua.
+2. Pengiriman data formulir edit menggunakan POST.
+3. Pemeriksaan metode permintaan dan aksi formulir.
+4. Validasi primary key sebelum UPDATE.
+5. Normalisasi dan validasi data masukan.
+6. Penyimpanan perubahan menggunakan MySQLi Prepared Statement.
+7. Pola Post-Redirect-Get (PRG) dan flash message.
+8. Pemertahanan nilai masukan menggunakan session.
+9. Verifikasi perubahan melalui operasi READ.
+
+**Hasil pemahaman:**
+Data dari formulir edit dikirim dengan metode POST, lalu aplikasi memeriksa aksi formulir dan primary key. Data masukan dinormalisasi dan divalidasi, kemudian keberadaan record diperiksa sebelum perubahan disimpan dengan prepared statement. Setelah itu halaman diarahkan ulang (PRG) dan menampilkan flash message. Jika gagal, masukan pengguna dipertahankan lewat session. Jika berhasil, hasilnya diperiksa melalui daftar data kontak.
+
+**Status pembelajaran:** Selesai
+
+**Perubahan kode:** Belum ada. Pembahasan bagian C berfokus pada pemahaman konsep dan alur pengembangan P14.
