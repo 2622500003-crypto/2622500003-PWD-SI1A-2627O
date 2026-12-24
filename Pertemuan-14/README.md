@@ -125,3 +125,17 @@ Data dari formulir edit dikirim dengan metode POST, lalu aplikasi memeriksa aksi
 **Status pembelajaran:** Selesai
 
 **Perubahan kode:** Belum ada. Pembahasan bagian C berfokus pada pemahaman konsep dan alur pengembangan P14.
+
+## D.1 Pemeriksaan Struktur Formulir Edit
+- Berkas yang diperiksa: `index.php`
+- Elemen formulir: `#contactForm`
+- Metode formulir: `POST`
+- Tujuan pengiriman: `index.php`
+- Pencegahan pengiriman pada mode edit: Ditemukan
+- Data lama pada formulir edit: Ditampilkan
+- Tombol formulir tambah: Tersedia
+
+**Hasil pemeriksaan aktual:**
+Formulir menggunakan metode POST ke index.php. Pada mode edit, data lama ditampilkan dan pengiriman masih dicegah dengan `onsubmit="return false;"`. Pada mode tambah, tombol Kirim dan Batal tersedia.
+
+**Status pemeriksaan:** Selesai
