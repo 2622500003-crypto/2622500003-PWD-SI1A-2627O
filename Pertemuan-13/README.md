@@ -64,3 +64,46 @@
 **Status:** Berhasil
 
 **Kendala:** Tidak ada
+
+## F.7 Pengujian Pengambilan Satu Record Menggunakan MySQLi Prepared Statement
+
+### 1. Kueri SELECT
+
+```sql
+SELECT * FROM tbl_kontak_2622500003 WHERE id = ?
+```
+
+### 2. Penggunaan MySQLi Prepared Statement
+
+- `mysqli_prepare()`: menyiapkan statement SELECT.
+- `mysqli_stmt_bind_param()`: mengikat parameter ID dengan tipe `i` (integer).
+- `mysqli_stmt_execute()`: menjalankan statement.
+- `mysqli_stmt_get_result()`: mengambil hasil kueri.
+- `mysqli_fetch_assoc()`: mengambil satu record sebagai larik asosiatif.
+- `mysqli_free_result()`: melepaskan hasil kueri.
+- `mysqli_stmt_close()`: menutup statement.
+
+### 3. Penanganan Kondisi
+
+| Kondisi | Pesan aplikasi |
+|---|---|
+| Persiapan statement gagal | Kueri pengambilan data gagal disiapkan. |
+| Eksekusi kueri gagal | Kueri pengambilan data gagal dijalankan. |
+| Hasil kueri gagal dibaca | Hasil pengambilan data gagal dibaca. |
+| Record tidak ditemukan | Data dengan ID tersebut tidak ditemukan. |
+| Record ditemukan | Data berhasil ditemukan. |
+
+### 4. Hasil Pengujian
+
+| ID yang diuji | Kondisi record | Pesan aktual | Hasil |
+|---|---|---|---|
+| ID dari tautan Edit | Tersedia | Data berhasil ditemukan. | Sesuai |
+| 122 | Tidak tersedia | Data dengan ID tersebut tidak ditemukan. | Sesuai |
+
+### 5. Catatan Hasil Pengujian
+
+Aplikasi berhasil mengambil record berdasarkan ID menggunakan prepared statement, dan menampilkan pesan yang sesuai ketika record tidak ditemukan.
+
+**Status pengujian:** Berhasil
+
+**Catatan kendala:** Tidak ada
