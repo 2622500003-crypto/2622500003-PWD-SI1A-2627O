@@ -50,3 +50,17 @@
 **Status:** Berhasil
 
 **Kendala:** Tidak ada
+
+## E.4 Pengujian Penerimaan dan Validasi ID
+
+| No | Nilai id yang diuji | Kondisi | Pesan aplikasi | Hasil |
+|---|---|---|---|---|
+| 1 | ID dari tautan Edit | Bilangan bulat positif | Tidak ada pesan "ID data tidak valid." | Sesuai |
+| 2 | abc | Bukan bilangan bulat | ID data tidak valid. | Sesuai |
+| 3 | 0 | Di bawah batas minimal 1 | ID data tidak valid. | Sesuai |
+
+**Catatan hasil:** Parameter id diterima melalui `$_GET` dan divalidasi menggunakan `FILTER_VALIDATE_INT` dengan nilai minimal 1. ID yang valid dapat diproses, sedangkan nilai `abc` dan `0` ditolak dengan pesan "ID data tidak valid."
+
+**Status:** Berhasil
+
+**Kendala:** Tidak ada
