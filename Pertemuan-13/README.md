@@ -173,3 +173,18 @@ $minatForm = $recordDitemukan
 **Status:** Sesuai
 
 **Catatan kendala:** Tidak ada
+
+## G.4 Pilihan Jenis Pesan, Minat, dan Program Studi
+
+| No | Yang diperiksa | Hasil |
+|---|---|---|
+| 1 | Radio jenis pesan terpilih sesuai record | Sesuai |
+| 2 | Checkbox topik yang diminati tercentang sesuai record | Sesuai |
+| 3 | Dropdown program studi terpilih sesuai record | Sesuai |
+| 4 | Formulir tambah tetap dapat menggunakan old input | Sesuai |
+
+**Catatan hasil:** Formulir edit menampilkan kembali pilihan jenis pesan, minat, dan program studi sesuai data record. Pada formulir tambah, ketiga elemen tersebut tetap dapat menggunakan old input.
+
+**Status:** Sesuai
+
+**Catatan kendala:** Tidak ada
