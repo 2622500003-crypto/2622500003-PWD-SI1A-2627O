@@ -158,3 +158,18 @@ $minatForm = $recordDitemukan
 **Status:** Sesuai
 
 **Catatan kendala:** Tidak ada
+
+## G.3 Nilai Awal pada Input Teks dan Textarea
+
+| No | Yang diperiksa | Hasil |
+|---|---|---|
+| 1 | Input teks menampilkan data sesuai record | Sesuai |
+| 2 | Textarea menampilkan data sesuai record | Sesuai |
+| 3 | Nilai diamankan dengan bersihkan() sebelum ditampilkan | Sesuai |
+| 4 | Formulir tambah tetap dapat menggunakan old input | Sesuai |
+
+**Catatan hasil:** Saat tautan Edit dipilih, input teks dan textarea terisi dengan data record yang sesuai. Nilai ditampilkan melalui fungsi bersihkan(), dan formulir tambah tetap menggunakan old input.
+
+**Status:** Sesuai
+
+**Catatan kendala:** Tidak ada
