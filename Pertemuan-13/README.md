@@ -16,15 +16,3 @@
 **Status:** Berhasil
 
 **Kendala:** Tidak ada
-
-## B.2 Menyalin dan Memeriksa Struktur Direktori
-
-| No | Yang diperiksa | Hasil |
-|---|---|---|
-| 1 | Proyek P12 disalin ke direktori Pertemuan-13 | Berhasil |
-| 2 | Direktori P12 tetap tersedia dan tidak diubah | Sesuai |
-| 3 | Struktur dan berkas aplikasi P13 lengkap | Sesuai |
-| 4 | Layanan Apache dan MySQL berjalan | Berhasil |
-| 5 | Aplikasi P13 dapat diakses melalui peramban | Berhasil |
-
-**Lokasi proyek:**
