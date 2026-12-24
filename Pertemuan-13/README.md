@@ -33,3 +33,20 @@
 **Status:** Berhasil
 
 **Kendala:** Tidak ada
+
+## D.3 Pengujian Pengiriman Primary Key melalui Tautan Edit
+
+| No | Yang diperiksa | Hasil |
+|---|---|---|
+| 1 | Setiap record memiliki tautan Edit | Sesuai |
+| 2 | Parameter id pada URL sama dengan primary key record yang dipilih | Sesuai |
+| 3 | Record berbeda menghasilkan nilai id berbeda | Sesuai |
+| 4 | URL diakhiri #contact dan tampilan menuju formulir Kontak | Sesuai |
+
+**Format URL:** `index.php?id=<id record>#contact`
+
+**Catatan hasil:** Setiap data kontak sudah memiliki tautan Edit. Saat tautan dipilih, primary key record dikirim melalui parameter id pada URL, nilainya sesuai dengan record yang dipilih, dan halaman diarahkan ke bagian formulir Kontak.
+
+**Status:** Berhasil
+
+**Kendala:** Tidak ada
