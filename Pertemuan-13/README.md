@@ -129,3 +129,32 @@ Aplikasi berhasil mengambil record berdasarkan ID menggunakan prepared statement
 **Status:** Sesuai
 
 **Catatan kendala:** Tidak ada
+
+## G.2 Pengolahan Data Minat untuk Checkbox
+
+**Kode:**
+
+```php
+$minatForm = $recordDitemukan
+    ? array_map("trim", explode(",", $dataEdit["minat"]))
+    : ($oldInput["minat"] ?? []);
+```
+
+**Hasil pemeriksaan**
+
+- Sumber data mode edit: `$dataEdit["minat"]`
+- Pemisah data: koma
+- Fungsi pemisah teks: `explode()`
+- Fungsi penghapus spasi: `trim()` melalui `array_map()`
+- Sumber data mode tambah: `$oldInput["minat"]`
+
+**Contoh perubahan data:**
+
+- Data teks: `"HTML, CSS"`
+- Hasil larik: `["HTML", "CSS"]`
+
+**Catatan hasil:** Data minat yang tersimpan sebagai teks diubah menjadi larik agar dapat digunakan untuk menentukan checkbox yang terpilih pada formulir edit.
+
+**Status:** Sesuai
+
+**Catatan kendala:** Tidak ada
