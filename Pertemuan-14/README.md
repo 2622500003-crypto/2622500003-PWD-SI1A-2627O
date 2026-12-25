@@ -394,3 +394,22 @@ Jumlah placeholder pada kueri UPDATE sesuai dengan sembilan parameter yang diika
 Kueri dijalankan setelah parameter diikat. Keberhasilan dan kegagalan eksekusi ditangani dengan pesan session yang sesuai, nilai masukan dipertahankan saat gagal, dan statement ditutup setelah digunakan.
 
 **Status:** Selesai
+
+## G.6 Penanganan Hasil dan Kegagalan UPDATE
+
+**Hasil pemeriksaan kode:**
+- Record tidak ditemukan atau tidak dapat diperiksa: Ditangani
+- Kueri UPDATE gagal disiapkan: Ditangani
+- Eksekusi UPDATE gagal: Ditangani
+- Eksekusi UPDATE berhasil: Ditangani
+- Nilai masukan dipertahankan ketika gagal: Ya
+- Statement ditutup: Ya
+- Kode CREATE P13 tetap dipertahankan: Ya
+
+**Catatan hasil pemeriksaan:**
+Cabang UPDATE memeriksa keberadaan record sebelum menjalankan kueri dan menangani setiap kondisi berhasil maupun gagal. Kode CREATE tetap tersedia pada cabang else.
+
+**Status:** Selesai
+
+**Catatan kendala:**
+Tidak ada
