@@ -313,3 +313,18 @@ Larik $oldInput memuat delapan elemen formulir yang sudah dinormalisasi, dan nam
 
 **Catatan kendala:**
 Tidak ada
+
+## F.5 Penanganan Kesalahan Validasi
+- Pemeriksaan kesalahan: `count($errors) > 0`
+- Session pesan kesalahan: `$_SESSION["form_errors"]`
+- Session nilai masukan: `$_SESSION["old_input"]`
+- Penghapusan pesan keberhasilan sebelumnya: `unset($_SESSION["status_validasi"])`
+- Proses penyimpanan hanya dilanjutkan jika tidak terdapat kesalahan.
+
+**Hasil pemeriksaan aktual:**
+Jika terdapat kesalahan validasi, pesan kesalahan dan nilai masukan disimpan ke session dan pesan keberhasilan sebelumnya dihapus. Proses UPDATE dan CREATE berada pada cabang elseif dan else, sehingga hanya berjalan jika tidak ada kesalahan.
+
+**Status:** Selesai
+
+**Catatan kendala:**
+Tidak ada
