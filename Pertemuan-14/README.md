@@ -425,3 +425,19 @@ Tidak ada
 Formulir tambah dan edit menggunakan method="post", dan pemrosesan POST dilakukan sebelum HTML ditampilkan. Setelah diproses, peramban diarahkan ke halaman GET.
 
 **Status:** Selesai
+
+## H.2 Penentuan Tujuan Redirect
+- Variabel pemeriksaan: `$updateGagal`
+- Kondisi: Aksi `update` dan terdapat pesan kesalahan.
+- Tujuan ketika UPDATE gagal: `index.php?id={id}#contact`
+- Tujuan ketika UPDATE berhasil: `index.php#contact`
+- Fungsi redirect: `header()`
+- Penghentian pemrosesan: `exit`
+
+**Hasil pemeriksaan aktual:**
+Tujuan redirect ditentukan berdasarkan $updateGagal. UPDATE yang gagal kembali ke formulir edit record yang sama, sedangkan UPDATE yang berhasil dan proses CREATE kembali ke index.php#contact. Redirect hanya ditulis satu kali di akhir blok POST.
+
+**Status:** Selesai
+
+**Catatan kendala:**
+Tidak ada
