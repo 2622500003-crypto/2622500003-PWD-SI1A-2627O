@@ -369,3 +369,15 @@ Kueri UPDATE memperbarui atribut nama, email, semester, tanggal, jenis_pesan, mi
 Kueri UPDATE disiapkan menggunakan mysqli_prepare() dengan koneksi $koneksi, dan hasilnya disimpan pada $stmtUpdate.
 
 **Status:** Selesai
+
+## G.4 Pengikatan Parameter UPDATE
+- Fungsi: `mysqli_stmt_bind_param()`
+- Statement: `$stmtUpdate`
+- String tipe: `ssisssssi`
+- Jumlah parameter: 9
+- Primary key: `$idUpdate`
+
+**Hasil pemeriksaan aktual:**
+Jumlah placeholder pada kueri UPDATE sesuai dengan sembilan parameter yang diikat. Urutan variabel mengikuti urutan placeholder, dan tipe parameternya sesuai.
+
+**Status:** Selesai
