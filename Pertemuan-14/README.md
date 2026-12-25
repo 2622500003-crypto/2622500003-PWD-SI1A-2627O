@@ -441,3 +441,16 @@ Tujuan redirect ditentukan berdasarkan $updateGagal. UPDATE yang gagal kembali k
 
 **Catatan kendala:**
 Tidak ada
+
+## H.3 Pemertahanan Konteks Edit
+
+**Hasil pemeriksaan kode:**
+- Kondisi kegagalan UPDATE: Sesuai
+- Primary key disertakan pada tujuan redirect ketika gagal: Ya
+- Tujuan redirect ketika gagal: `index.php?id={id}#contact`
+- Tujuan redirect ketika berhasil: `index.php#contact`
+
+**Catatan hasil pemeriksaan:**
+Kondisi kegagalan membaca pesan pada $_SESSION["form_errors"], sehingga kegagalan validasi, record tidak ditemukan, maupun kegagalan query mengarahkan kembali ke formulir edit dengan ID yang sama.
+
+**Status:** Selesai
