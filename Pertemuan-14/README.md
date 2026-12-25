@@ -192,3 +192,14 @@ Mode tambah menampilkan tombol Kirim dan Batal. Mode edit menampilkan tombol Sim
 
 **Catatan kendala:**
 Tidak ada
+
+## E.1 Pemeriksaan Metode Permintaan
+- Berkas: `index.php`
+- Pemeriksaan: `$_SERVER["REQUEST_METHOD"] === "POST"`
+- Kondisi pemeriksaan: Tetap tersedia
+- Posisi pemeriksaan: Sebelum pemrosesan data formulir.
+
+**Hasil pemeriksaan aktual:**
+Blok pemrosesan formulir diawali dengan pemeriksaan metode POST, sehingga hanya dijalankan ketika peladen menerima permintaan POST.
+
+**Status:** Selesai
