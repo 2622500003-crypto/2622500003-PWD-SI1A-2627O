@@ -483,3 +483,19 @@ Kondisi kegagalan membaca pesan pada $_SESSION["form_errors"], sehingga kegagala
 
 **Catatan kendala:**
 Tidak ada
+
+## I.1 Penyimpanan Nilai Masukan ke Session
+
+**Hasil pemeriksaan kode:**
+- Validasi gagal: Tersedia
+- Record tidak ditemukan: Tersedia
+- Kueri UPDATE gagal disiapkan: Tersedia
+- Eksekusi UPDATE gagal: Tersedia
+
+**Catatan hasil pemeriksaan:**
+Nilai $oldInput disimpan ke $_SESSION["old_input"] pada keempat kondisi kegagalan, tanpa penyimpanan berulang di luar kondisi tersebut.
+
+**Status pemeriksaan:** Sesuai
+
+**Catatan kendala:**
+Tidak ada
