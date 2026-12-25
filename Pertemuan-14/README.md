@@ -468,3 +468,18 @@ Kondisi kegagalan membaca pesan pada $_SESSION["form_errors"], sehingga kegagala
 - Posisi pesan: Sebelum formulir
 
 **Status:** Selesai
+
+## H.5 Pengelolaan Flash Message dan Session
+
+**Hasil pemeriksaan aktual:**
+- Pengambilan `form_errors`: Sesuai
+- Pengambilan `status_validasi`: Sesuai
+- Pengambilan `old_input`: Sesuai
+- Pemeriksaan `hasOldInput`: Sesuai
+- Pengambilan `blokir_form`: Sesuai
+- Penghapusan session setelah diambil: Sesuai
+
+**Status:** Selesai
+
+**Catatan kendala:**
+Tidak ada
