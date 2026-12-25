@@ -203,3 +203,18 @@ Tidak ada
 Blok pemrosesan formulir diawali dengan pemeriksaan metode POST, sehingga hanya dijalankan ketika peladen menerima permintaan POST.
 
 **Status:** Selesai
+
+## E.2 Pemeriksaan Aksi Formulir
+- Berkas: `index.php`
+- Variabel aksi: `$aksiForm`
+- Nilai yang diizinkan: `tambah` dan `update`
+- Pemeriksaan menggunakan: `in_array()`
+- Penanganan aksi tidak valid: Session, redirect, dan `exit`.
+
+**Hasil pemeriksaan aktual:**
+Pemeriksaan aksi berada di dalam blok POST sebelum pengambilan data formulir. Nilai yang diizinkan sesuai dengan input tersembunyi pada formulir, yaitu tambah dan update.
+
+**Status:** Selesai
+
+**Catatan kendala:**
+Tidak ada
