@@ -118,7 +118,7 @@ Tidak ada
 - Berkas: `index.php`
 - Lokasi: Pemeriksaan daftar aksi formulir POST.
 - Aksi yang diizinkan: `tambah`, `update`, dan `hapus`.
-- Status: Selesai.
+- Status: Selesai..
 
 ### D.2 Validasi Primary Key DELETE
 - Berkas: `index.php`
