@@ -44,3 +44,38 @@ Aplikasi P14 dapat dijalankan. Data kontak tampil, penambahan data berhasil, dan
 
 **Catatan kendala:**
 Tidak ada
+
+## B.2 Pemeriksaan Struktur Direktori dan Lingkungan Pengembangan
+
+**Lokasi direktori proyek:**
+`C:\laragon\www\2622500003-pwd-si1a-2627o\Pertemuan-15\`
+
+**Hasil pemeriksaan struktur direktori:**
+- `index.php`: Tersedia
+- `fungsi.php`: Tersedia
+- `koneksi.php`: Tersedia
+- `script.js`: Tersedia
+- `style.css`: Tersedia
+- `README.md`: Tersedia
+- `db-p14-db_pwd_2622500003.sql`: Tidak tersedia (tidak disalin)
+- Direktori `img/` dan berkas `foto-profil.jpg`: Tersedia
+
+**Hasil pemeriksaan layanan:**
+- Apache: Berjalan
+- MySQL: Berjalan
+
+**Alamat aplikasi P15:**
+`http://localhost/2622500003-pwd-si1a-2627o/Pertemuan-15/`
+
+**Hasil pengujian aplikasi:**
+- Halaman utama: Dapat diakses
+- Tampilan profil dan navigasi: Sesuai
+- Penyajian data kontak: Data berhasil ditampilkan
+
+**Catatan hasil pemeriksaan:**
+Berkas P14 berhasil disalin ke Pertemuan-15 tanpa README.md dan file basis data. Apache dan MySQL berjalan, dan aplikasi P15 dapat diakses melalui peramban.
+
+**Status pemeriksaan:** Berhasil
+
+**Catatan kendala:**
+Tidak ada
