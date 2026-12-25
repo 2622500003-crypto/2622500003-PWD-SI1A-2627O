@@ -232,3 +232,21 @@ Tidak ada
 Validasi primary key berada setelah pemeriksaan aksi dan sebelum pemrosesan data formulir, serta hanya dijalankan untuk aksi update.
 
 **Status:** Selesai
+
+## E.4 Pemeriksaan Penanganan Permintaan Tidak Valid
+
+**Hasil pemeriksaan kode:**
+- Aksi formulir tidak valid: Ditangani
+- Primary key tidak valid: Ditangani
+- Pesan kesalahan disimpan melalui session: Ya
+- Redirect dilakukan: Ya
+- Pemrosesan dihentikan menggunakan `exit`: Ya
+- Urutan pemeriksaan: Sesuai
+
+**Catatan hasil pemeriksaan:**
+Blok POST memeriksa aksi formulir terlebih dahulu, kemudian primary key untuk aksi update. Setiap kondisi tidak valid menyimpan pesan ke session, melakukan redirect, dan menghentikan pemrosesan.
+
+**Status:** Selesai
+
+**Catatan kendala:**
+Tidak ada
