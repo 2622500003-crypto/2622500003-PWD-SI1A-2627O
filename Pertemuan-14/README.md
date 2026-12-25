@@ -250,3 +250,20 @@ Blok POST memeriksa aksi formulir terlebih dahulu, kemudian primary key untuk ak
 
 **Catatan kendala:**
 Tidak ada
+
+## F.1 Pengambilan Data Masukan Formulir
+- Berkas: `index.php`
+- Sumber data: `$_POST`
+- Data teks: nama, email, semester, tanggal, jenis pesan, program studi, dan pesan.
+- Data checkbox: `minat`
+- Pemeriksaan tipe data: `is_string()` dan `is_array()`
+- Pembatasan pilihan checkbox: `HTML` dan `CSS`
+- Penghapusan pilihan ganda: `array_unique()`
+
+**Hasil pemeriksaan aktual:**
+Seluruh data formulir diambil melalui $_POST. Data teks diperiksa dengan is_string() dan trim(), sedangkan data checkbox diperiksa sebagai larik dan dibatasi pada nilai yang diizinkan.
+
+**Status:** Selesai
+
+**Catatan kendala:**
+Tidak ada
