@@ -139,3 +139,16 @@ Data dari formulir edit dikirim dengan metode POST, lalu aplikasi memeriksa aksi
 Formulir menggunakan metode POST ke index.php. Pada mode edit, data lama ditampilkan dan pengiriman masih dicegah dengan `onsubmit="return false;"`. Pada mode tambah, tombol Kirim dan Batal tersedia.
 
 **Status pemeriksaan:** Selesai
+
+## D.2 Mengaktifkan Pengiriman Formulir Edit
+- Berkas: `index.php`
+- Lokasi perubahan: Elemen pembuka `#contactForm`
+- Metode pengiriman: `POST`
+- Atribut `onsubmit="return false;"`: Sudah dihapus
+
+**Hasil pemeriksaan aktual:**
+Atribut pencegah pengiriman sudah tidak ada pada elemen pembuka formulir. Pemisahan kelas formulir tambah dan edit tetap dipertahankan.
+
+**Status:** Selesai
+
+**Catatan:** Pengiriman formulir telah diaktifkan. Informasi aksi dan primary key akan ditambahkan pada tahap berikutnya.
