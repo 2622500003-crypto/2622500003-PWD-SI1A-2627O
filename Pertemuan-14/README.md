@@ -413,3 +413,15 @@ Cabang UPDATE memeriksa keberadaan record sebelum menjalankan kueri dan menangan
 
 **Catatan kendala:**
 Tidak ada
+
+## H.1 Memahami Pola PRG
+- Metode pengiriman formulir: POST
+- Metode setelah redirect: GET
+- Fungsi redirect: `header()`
+- Penghentian pemrosesan: `exit`
+- Penyimpanan pesan sementara: Session
+
+**Hasil pemeriksaan aktual:**
+Formulir tambah dan edit menggunakan method="post", dan pemrosesan POST dilakukan sebelum HTML ditampilkan. Setelah diproses, peramban diarahkan ke halaman GET.
+
+**Status:** Selesai
