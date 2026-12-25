@@ -328,3 +328,21 @@ Jika terdapat kesalahan validasi, pesan kesalahan dan nilai masukan disimpan ke 
 
 **Catatan kendala:**
 Tidak ada
+
+## G.1 Pemeriksaan Keberadaan Record
+- Berkas: `index.php`
+- Variabel kueri: `$sqlCek`
+- Tabel: `tbl_kontak_2622500003`
+- Kondisi pencarian: `WHERE id = ?`
+- Variabel statement: `$stmtCek`
+- Variabel hasil pemeriksaan: `$recordAda`
+- Parameter: `$idUpdate`
+- Tipe parameter: `i`
+
+**Hasil pemeriksaan aktual:**
+Keberadaan record diperiksa dengan kueri SELECT terparameterisasi sebelum UPDATE. Primary key diikat sebagai integer dan tidak digabungkan langsung ke dalam teks SQL.
+
+**Status:** Selesai
+
+**Catatan kendala:**
+Tidak ada
