@@ -346,3 +346,15 @@ Keberadaan record diperiksa dengan kueri SELECT terparameterisasi sebelum UPDATE
 
 **Catatan kendala:**
 Tidak ada
+
+## G.2 Penyusunan Kueri UPDATE
+- Nama tabel: `tbl_kontak_2622500003`
+- Variabel kueri: `$sqlUpdate`
+- Jumlah atribut yang diperbarui: 8
+- Kondisi record: `WHERE id = ?`
+- Penggabungan pilihan minat: `implode(", ", $minatValid)`
+
+**Hasil pemeriksaan aktual:**
+Kueri UPDATE memperbarui atribut nama, email, semester, tanggal, jenis_pesan, minat, prodi, dan pesan pada satu tabel, dengan primary key sebagai kondisi record. Atribut tersebut sesuai dengan struktur tabel.
+
+**Status:** Selesai
