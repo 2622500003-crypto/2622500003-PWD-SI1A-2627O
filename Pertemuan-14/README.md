@@ -597,3 +597,23 @@ Tidak ada
 Formulir tambah mengirimkan aksi tambah tanpa primary key. Formulir edit mengirimkan aksi update beserta ID record. Jika record tidak ditemukan, keduanya tidak dikirimkan.
 
 **Status:** Selesai
+
+## J.2 Memastikan Formulir Edit Berdasarkan Record
+
+**Hasil pemeriksaan record ditemukan:**
+- Data awal formulir: Ditampilkan
+- Tombol Simpan Perubahan: Ditampilkan
+- Tautan Batal: Ditampilkan
+
+**Hasil pemeriksaan record tidak ditemukan:**
+- Pesan data tidak ditemukan: Ditampilkan
+- Tombol pengiriman formulir: Tidak ditampilkan
+
+**Hasil pemeriksaan mode tambah:**
+- Tombol Kirim: Ditampilkan
+- Tombol Batal: Ditampilkan
+
+**Catatan hasil pengujian:**
+Record yang ditemukan menampilkan data awal beserta tombol Simpan Perubahan dan tautan Batal. Record yang tidak ditemukan hanya menampilkan pesan tanpa tombol pengiriman. Mode tambah tetap menampilkan tombol Kirim dan Batal.
+
+**Status:** Selesai
