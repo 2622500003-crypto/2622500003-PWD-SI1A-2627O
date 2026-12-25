@@ -267,3 +267,17 @@ Seluruh data formulir diambil melalui $_POST. Data teks diperiksa dengan is_stri
 
 **Catatan kendala:**
 Tidak ada
+
+## F.2 Normalisasi Data Masukan
+- Normalisasi teks: `trim()`
+- Pembatasan checkbox: `in_array()` dengan nilai `HTML` dan `CSS`
+- Penghapusan duplikasi: `array_unique()`
+- Penyusunan ulang indeks: `array_values()`
+
+**Hasil pemeriksaan aktual:**
+Data teks dinormalisasi menggunakan trim(). Nilai checkbox dibatasi pada HTML dan CSS, duplikasinya dihilangkan dengan array_unique(), dan indeksnya disusun ulang dengan array_values().
+
+**Status:** Selesai
+
+**Catatan kendala:**
+Tidak ada
