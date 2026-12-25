@@ -499,3 +499,19 @@ Nilai $oldInput disimpan ke $_SESSION["old_input"] pada keempat kondisi kegagala
 
 **Catatan kendala:**
 Tidak ada
+
+## I.2 Pengambilan Nilai Masukan dari Session
+
+**Hasil pemeriksaan kode:**
+- Pengambilan `$oldInput`: Sesuai
+- Deklarasi `$hasOldInput`: Sesuai
+- Penghapusan `$_SESSION["old_input"]`: Sesuai
+- Urutan penempatan kode: Sesuai
+
+**Catatan hasil pemeriksaan:**
+$oldInput diambil dari session, $hasOldInput dideklarasikan setelahnya, lalu session old_input dihapus. Semuanya berada sebelum penentuan sumber nilai formulir.
+
+**Status pemeriksaan:** Sesuai
+
+**Catatan kendala:**
+Tidak ada
