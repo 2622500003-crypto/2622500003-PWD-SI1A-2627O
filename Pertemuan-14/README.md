@@ -454,3 +454,17 @@ Tidak ada
 Kondisi kegagalan membaca pesan pada $_SESSION["form_errors"], sehingga kegagalan validasi, record tidak ditemukan, maupun kegagalan query mengarahkan kembali ke formulir edit dengan ID yang sama.
 
 **Status:** Selesai
+
+## H.4 Penampilan Flash Message
+- Variabel pesan kesalahan: `$errors`
+- Variabel pesan keberhasilan: `$statusValidasi`
+- Tampilan pesan kesalahan: `form-feedback-error`
+- Tampilan pesan keberhasilan: `form-feedback-success`
+- Fungsi penanganan keluaran: `bersihkan()`
+
+**Hasil pemeriksaan aktual:**
+- Pesan kesalahan: Tersedia
+- Pesan keberhasilan: Tersedia
+- Posisi pesan: Sebelum formulir
+
+**Status:** Selesai
