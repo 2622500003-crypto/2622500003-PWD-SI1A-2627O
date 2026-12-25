@@ -44,7 +44,7 @@ CREATE TABLE `tbl_kontak_2622500003` (
 --
 
 INSERT INTO `tbl_kontak_2622500003` (`nama`, `email`, `semester`, `tanggal`, `jenis_pesan`, `minat`, `prodi`, `pesan`, `id`) VALUES
-('kila', 'kila@gmail.com', 1, '2026-11-25', 'saran', 'HTML', 'SI', 'kila', 1);
+('bahari', 'kila@gmail.com', 1, '2026-11-25', 'saran', 'HTML', 'SI', 'kila', 1);
 
 --
 -- Indexes for dumped tables
