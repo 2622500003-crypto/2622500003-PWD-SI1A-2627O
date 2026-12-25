@@ -617,3 +617,15 @@ Formulir tambah mengirimkan aksi tambah tanpa primary key. Formulir edit mengiri
 Record yang ditemukan menampilkan data awal beserta tombol Simpan Perubahan dan tautan Batal. Record yang tidak ditemukan hanya menampilkan pesan tanpa tombol pengiriman. Mode tambah tetap menampilkan tombol Kirim dan Batal.
 
 **Status:** Selesai
+
+## J.3 Menerapkan dan Menguji Kondisi Penampilan Formulir
+- Kondisi penampilan: `if (!$blokirForm)`
+- Pengujian kondisi normal: Formulir ditampilkan
+- Pengujian sementara `$blokirForm = true`: Formulir disembunyikan
+- Setelah perintah sementara dihapus: Formulir ditampilkan
+- Perintah pengujian sementara: Sudah dihapus
+
+**Catatan hasil pengujian:**
+Formulir tampil pada kondisi normal, tersembunyi saat $blokirForm diatur true untuk sementara, dan tampil kembali setelah perintah tersebut dihapus.
+
+**Status:** Selesai
