@@ -629,3 +629,24 @@ Record yang ditemukan menampilkan data awal beserta tombol Simpan Perubahan dan 
 Formulir tampil pada kondisi normal, tersembunyi saat $blokirForm diatur true untuk sementara, dan tampil kembali setelah perintah tersebut dihapus.
 
 **Status:** Selesai
+
+## J.4 Memverifikasi Hasil UPDATE melalui READ
+
+**Data record yang diuji:**
+- ID record: 1
+- Nama sebelum UPDATE: kila
+- Nama setelah UPDATE: bahari
+
+**Hasil pengujian:**
+- Proses UPDATE: Berhasil
+- Pesan keberhasilan: Ditampilkan
+- Data terbaru pada READ: Ditampilkan
+- Kesesuaian data hasil READ: Sesuai
+
+**Catatan hasil pengujian:**
+Nama pada record ID 1 berhasil diperbarui dari kila menjadi bahari. Pesan keberhasilan ditampilkan, dan daftar data kontak menampilkan nama terbaru.
+
+**Status:** Berhasil
+
+**Catatan kendala:**
+Tidak ada
