@@ -557,3 +557,24 @@ Pengujian dilakukan dengan mengisi semester 0 pada record ID 1. Validasi menolak
 
 **Catatan kendala:**
 Tidak ada
+
+## I.5 Pengujian Primary Key dan Record Tidak Ditemukan
+
+**Hasil pengujian primary key tidak valid:**
+- ID yang diuji: abc
+- Pesan kesalahan: Ditampilkan
+- Formulir: Diblokir
+
+**Hasil pengujian record tidak ditemukan:**
+- ID yang diuji: 122
+- Pesan kesalahan: Ditampilkan
+- Formulir edit: Ditampilkan
+- Tombol Simpan Perubahan: Tidak ditampilkan
+
+**Catatan hasil pengujian:**
+Primary key tidak valid ditolak dengan pesan kesalahan dan formulir diblokir. Untuk ID yang tidak memiliki record, aplikasi menampilkan pesan data tidak ditemukan tanpa tombol Simpan Perubahan.
+
+**Status pengujian:** Berhasil
+
+**Catatan kendala:**
+Tidak ada
