@@ -530,3 +530,30 @@ $nilaiForm dan $minatForm sudah menggunakan $hasOldInput, sehingga masukan terak
 
 **Catatan kendala:**
 Tidak ada
+
+## I.4 Pengujian Pemertahanan Nilai Formulir
+
+**Data record yang diuji:**
+- ID record: 1
+- Nama: kila
+
+**Hasil pengujian:**
+
+| Elemen formulir | Hasil tampilan |
+| --- | --- |
+| Nama | Sesuai |
+| Email | Sesuai |
+| Semester | Sesuai |
+| Tanggal | Sesuai |
+| Radio jenis pesan | Sesuai |
+| Checkbox minat | Sesuai |
+| Select program studi | Sesuai |
+| Pesan | Sesuai |
+
+**Catatan hasil pengujian:**
+Pengujian dilakukan dengan mengisi semester 0 pada record ID 1. Validasi menolak perubahan, dan nilai yang dikirim sebelumnya ditampilkan kembali pada formulir edit.
+
+**Status pengujian:** Berhasil
+
+**Catatan kendala:**
+Tidak ada
