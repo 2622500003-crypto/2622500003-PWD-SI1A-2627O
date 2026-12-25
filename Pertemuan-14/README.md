@@ -358,3 +358,14 @@ Tidak ada
 Kueri UPDATE memperbarui atribut nama, email, semester, tanggal, jenis_pesan, minat, prodi, dan pesan pada satu tabel, dengan primary key sebagai kondisi record. Atribut tersebut sesuai dengan struktur tabel.
 
 **Status:** Selesai
+
+## G.3 Persiapan Kueri UPDATE
+- Fungsi: `mysqli_prepare()`
+- Koneksi: `$koneksi`
+- Kueri: `$sqlUpdate`
+- Variabel statement: `$stmtUpdate`
+
+**Hasil pemeriksaan aktual:**
+Kueri UPDATE disiapkan menggunakan mysqli_prepare() dengan koneksi $koneksi, dan hasilnya disimpan pada $stmtUpdate.
+
+**Status:** Selesai
